@@ -42,7 +42,8 @@ Verder goed bezig!!
 clear timeout, maak andere kleur, haal bijv. leeg button weg na gebruik, zijn de vinkjes nodig? maak een enkele functie die je kan aanroepen.
 
 
-``` document.getElementById('btn1').addEventListener('click', function() {
+``` javascript
+document.getElementById('btn1').addEventListener('click', function() {
     btn1.classList.toggle('opacity');
     if (btn1.classList.contains("viewed")) {
         btn1.classList.remove('viewed');
