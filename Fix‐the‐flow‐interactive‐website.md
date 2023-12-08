@@ -32,6 +32,15 @@ opacity {
 
 ```
 
+### Feedback 08/12
+Mooi dat je comments gebruikt voor je javascript, Feedback op je ontwerp:
+
+Probeer nog het vinkje beter aan de huisstijl toe te passen.
+Verder goed bezig!!
+
+
+clear timeout, maak andere kleur, haal bijv. leeg button weg na gebruik, zijn de vinkjes nodig? maak een enkele functie die je kan aanroepen.
+
 
 ## Testen
 
