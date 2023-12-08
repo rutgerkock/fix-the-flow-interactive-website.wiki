@@ -42,6 +42,22 @@ Verder goed bezig!!
 clear timeout, maak andere kleur, haal bijv. leeg button weg na gebruik, zijn de vinkjes nodig? maak een enkele functie die je kan aanroepen.
 
 
+``` document.getElementById('btn1').addEventListener('click', function() {
+    btn1.classList.toggle('opacity');
+    if (btn1.classList.contains("viewed")) {
+        btn1.classList.remove('viewed');
+    } else {
+    }
+    /*clear timeout, maak andere kleur, haal bijv. leeg button weg na gebruik, zijn de vinkjes nodig? maak een enkele functie die je kan aanroepen.*/
+    setTimeout(() => {
+        btn1.classList.toggle('opacity');
+        btn1.classList.add('viewed');
+    }, 5000);
+});
+```
+
+Dit is momenteel mijn js, grootste feedback hierop was dat ik er 1 functie van moest maken, dit is ook zeker het plan. Verder wil ik ook de een functie schrijven die de timout annuleert. 
+
 ## Testen
 
 
