@@ -1,6 +1,7 @@
 ## Analyseren
 Het plan is om een interactieve manier om de app van de opdrachtgever te ontdekken, dit wil ik doen door verschillende knoppen en tekstboxen toe te voegen aan een screenshot van de app. Op deze manier kan de gebruiker de app leren kennen zonder een saaie tekst te lezen.
 
+
 ## Ontwerpen
 Na overleg met de opdrachtgever tot de conclusie gekomen dat beide design een goede optie zijn, maak basisversies van beide (als mogelijk) en kijk daarna wat de voorkeur heeft.
 
@@ -14,7 +15,6 @@ Breakdown:
 ![20796B86-12C5-49E7-815E-C12AF155BCDF_4_5005_c](https://github.com/rutgerkock/fix-the-flow-wireflow/assets/114153177/d7d1650a-f8e6-4250-b881-9b33ccbcab04)
 
 
-## Ontwerpen
 Ik ben begonnen met het screenshot in Figma, heb wat dingen nagebouwd zodat ik er meer mee kan, zoals de ton. Ik heb knoppen toegevoegd op het scherm en tekstboxen om iets te weten te komen. Totaal zijn het 3 interacties.
 
 <img width="520" alt="Screenshot 2023-12-04 at 11 19 39" src="https://github.com/rutgerkock/fix-the-flow-wireflow/assets/114153177/8c560d66-4072-4a46-a7b4-dd8a0dcad817">
