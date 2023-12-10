@@ -56,6 +56,35 @@ document.getElementById('btn1').addEventListener('click', function() {
     }, 5000);
 });
 ```
+### Wisselen van layout
+Ik had de hele website gemaakt met flex, alles onder of naast elkaar zetten en een max-width geven. Ik kreeg hier later problemen mee in het responsive maken op verschillende schermformaten. Heb dus een middag opgeofferd om te wisselen naar een flex layout. Hiermee heb ik het nu voor elkaar met een paar Media Queries om makkelijk van layout te wisselen. Ook ben ik wat vertrouwder met grid gebruiken. 
+
+```css
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(7, min-content);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+}
+
+.section1 { grid-area: 1 / 1 / 2 / 6; }
+.section2 { grid-area: 2 / 1 / 3 / 6; }
+.section3 { grid-area: 3 / 1 / 4 / 6; }
+.section4 { grid-area: 5 / 1 / 6 / 6; }
+.section5 { grid-area: 6 / 1 / 7 / 6; }
+.section6 { grid-area: 7 / 1 / 8 / 6; }
+.section7 { grid-area: 4 / 1 / 5 / 6; }
+
+.section1, .section2, .section3, .section5, .section6, .section7 {
+    padding: 0 8% 0 8%;
+}
+
+.section1, .section2, .section3, .section4, .section5, .section6 {
+    padding-top: 4rem;
+}
+```
+
 
 Dit is momenteel mijn js, grootste feedback hierop was dat ik er 1 functie van moest maken, dit is ook zeker het plan. Verder wil ik ook de een functie schrijven die de timout annuleert. 
 
