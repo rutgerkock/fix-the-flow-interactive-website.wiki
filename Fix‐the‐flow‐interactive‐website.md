@@ -72,6 +72,10 @@ document.getElementById('btn1').addEventListener('click', function() {
     }, 5000);
 });
 ```
+
+Dit is momenteel mijn js, grootste feedback hierop was dat ik er 1 functie van moest maken, dit is ook zeker het plan. Verder wil ik ook de een functie schrijven die de timout annuleert. 
+
+
 ### Wisselen van layout
 Ik had de hele website gemaakt met flex, alles onder of naast elkaar zetten en een max-width geven. Ik kreeg hier later problemen mee in het responsive maken op verschillende schermformaten. Heb dus een middag opgeofferd om te wisselen naar een flex layout. Hiermee heb ik het nu voor elkaar met een paar Media Queries om makkelijk van layout te wisselen. Ook ben ik wat vertrouwder met grid gebruiken. 
 
@@ -101,8 +105,52 @@ Ik had de hele website gemaakt met flex, alles onder of naast elkaar zetten en e
 }
 ```
 
+### Nieuwe app-preview
+Een nieuwe om de app interactief weer te geven. Wat ik nu heb gedaan is dat ik afhankelijk van het minimale scherm formaat een animatie heb waar het telefoon "scherm" opzij schuift en een tekstblokje in beeld komt met een uitleg rondom die sectie van de app. Op het scherm zit een kleine ronde knop met een "pulse" animatie, waarmee de zojuist uitgelegde animatie in werking gezet wordt. Na de eerste klik op de knop wordt de pulse animatie stopgezet. 
 
-Dit is momenteel mijn js, grootste feedback hierop was dat ik er 1 functie van moest maken, dit is ook zeker het plan. Verder wil ik ook de een functie schrijven die de timout annuleert. 
+```css
+.button_phone {
+    position: absolute;
+    background-color: dodgerblue;
+    z-index: 823;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;    
+    animation: pulse 1s infinite;
+}
+
+#button_phone_1 {
+    left: 55%;
+    top: 22%;
+}
+
+.button_phone.pulse {
+    animation: none;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(0.9);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(0.9);
+    }
+}
+
+.toggle_phone {
+    margin-left: -10rem;
+}
+
+#text_container.toggle_text {
+    margin-left: -1rem;
+}
+
+```
 
 ## Testen
 
