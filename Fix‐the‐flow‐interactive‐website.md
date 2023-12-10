@@ -1,8 +1,8 @@
 ## Analyseren
-
+Het plan is om een interactieve manier om de app van de opdrachtgever te ontdekken, dit wil ik doen door verschillende knoppen en tekstboxen toe te voegen aan een screenshot van de app. Op deze manier kan de gebruiker de app leren kennen zonder een saaie tekst te lezen.
 
 ## Ontwerpen
-Het plan is om een interactieve manier om de app van de opdrachtgever te ontdekken, dit wil ik doen door verschillende knoppen en tekstboxen toe te voegen aan een screenshot van de app. Op deze manier kan de gebruiker de app leren kennen zonder een saaie tekst te lezen.
+Na overleg met de opdrachtgever tot de conclusie gekomen dat beide design een goede optie zijn, maak basisversies van beide (als mogelijk) en kijk daarna wat de voorkeur heeft.
 
 Design 1:
 
