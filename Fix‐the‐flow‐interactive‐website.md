@@ -108,5 +108,5 @@ Dit is momenteel mijn js, grootste feedback hierop was dat ik er 1 functie van m
 
 
 ## Integreren 
-
+De pagina staat live op GitHub pages
 
