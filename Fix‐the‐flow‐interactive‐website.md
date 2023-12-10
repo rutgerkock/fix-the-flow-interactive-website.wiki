@@ -154,7 +154,6 @@ Een nieuwe om de app interactief weer te geven. Wat ik nu heb gedaan is dat ik a
 
 ## Testen
 
-
 ## Integreren 
 De pagina staat live op GitHub pages
 
