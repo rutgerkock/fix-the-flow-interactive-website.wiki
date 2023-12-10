@@ -21,7 +21,7 @@ Ik ben begonnen met het screenshot in Figma, heb wat dingen nagebouwd zodat ik e
 
 ## Bouwen
 
-Het uiteindelijke design is een combinatie geworden van de eerste 2 designs, zie: h[rutgerkock/fix-the-flow-interactive-website](`https://rutgerkock.github.io/fix-the-flow-interactive-website/#waarom2_section`)
+Het uiteindelijke design is een combinatie geworden van de eerste 2 designs, zie: [rutgerkock/fix-the-flow-interactive-website](https://rutgerkock.github.io/fix-the-flow-interactive-website/#waarom2_section)
 ### Interactieve weergave voor de app
 Ik ben begonnen met het screenshot plaatsen, en vervolgens de functionaliteit van de buttons te coderen. Dit heb ik eerst gedaan met ```button.style.opacity ``` maar dit bleek later minder handig te zijn. Ik ben dus geswitched naar ```button.toggle.classlist ``` wat beter werkte. Ik heb vervolgens de knoppen een styling gegeven en een positie. Daarna ging ik aan de slag met een animatie, met feedback van Berat ben ik gaan kijken naar een soort groei animatie, en gekomen tot: 
 ```css .
