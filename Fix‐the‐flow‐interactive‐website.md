@@ -162,6 +162,9 @@ Je hebt gehoord over bRain en overweegt te investeren, maar wil eerst meer te we
 proef-test:
 Pulse-animatie maakt het voldoende duidelijk dat er iets te vinden is achter de knop.
 
+Gebruikerstest:
+In eerste instantie de knop gemist. De website heeft uitgebreide informatie dus mistte niet per se iets, maar de knop is niet duidelijk genoeg. Idee: Maak de knop ietsje groter en voeg een mooie krul-pijl toe aan de pagina, onderaan de app-sectie. Hiermee zorg je dat de gebruiker na het lezen over de app, naar de interactieve preview gestuurd wordt, en dan door de pulserende knoppen op eigen iniatief op onderzoek gaat.
+
 ## Integreren 
 De pagina staat live op GitHub pages
 
