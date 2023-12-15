@@ -153,6 +153,11 @@ Een nieuwe om de app interactief weer te geven. Wat ik nu heb gedaan is dat ik a
 ```
 
 ## Testen
+Taak:
+De gebruiker gebruikt de knoppen om iets te weten te komen over de app.
+
+Scenario:
+Je hebt gehoord over bRain en overweegt te investeren, maar wil eerst meer te weten te komen over het product, en probeert hier iets te over te vinden op hun website.
 
 ## Integreren 
 De pagina staat live op GitHub pages
