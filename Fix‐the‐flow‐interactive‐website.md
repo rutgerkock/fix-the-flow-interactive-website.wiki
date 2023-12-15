@@ -159,6 +159,9 @@ De gebruiker gebruikt de knoppen om iets te weten te komen over de app.
 Scenario:
 Je hebt gehoord over bRain en overweegt te investeren, maar wil eerst meer te weten te komen over het product, en probeert hier iets te over te vinden op hun website.
 
+proef-test:
+Pulse-animatie maakt het voldoende duidelijk dat er iets te vinden is achter de knop.
+
 ## Integreren 
 De pagina staat live op GitHub pages
 
