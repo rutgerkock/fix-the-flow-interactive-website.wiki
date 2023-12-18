@@ -188,5 +188,5 @@ De gebruiker krijgt nadere uitleg pas nadat er een interactie heeft plaats gevon
 ![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/f985787a-28fc-49df-b721-013cea928c1c)
 
 
-###Feedback
+### Feedback
 Ziet er goed uit, zelfde als vorige feedback, maak het effect groter/uitgebreider/duidelijker zodat het beter zichtbaar is. En het duidelijker is dat er meer informatie achter de interactie zit.
