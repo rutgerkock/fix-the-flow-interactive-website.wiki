@@ -174,16 +174,15 @@ De pagina staat live op GitHub pages
 ### Feedforward
 Op mijn webpagina gebruik ik feedforward om duidelijk te maken dat een button een functie heeft. Ik doe dit met een pulserend effect om aan te geven dat de knop niet statisch is, maar een functie heeft. 
 
-![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/70ddd967-9e78-4c73-8056-9b7dc77efed4)
+![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/e0c38a94-f1d1-4959-bc3d-a9bd8fed6589)
 
 
 ### Feedback
 Nadat de gebruiker de tekstwolk heeft geopend stopt de button met het pulserende effect waardoor het duidelijk wordt dat die tekstwolk bekeken en gesloten is.
 
-![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/917f6055-98b2-4f26-bd01-95b2a82e1907)
-
+![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/0a456f9f-1197-4fc8-9d00-b8c239178fda)
 
 ### Progressive Disclosure
 De gebruiker krijgt nadere uitleg pas nadat er een interactie heeft plaats gevonden.
 
-![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/917f6055-98b2-4f26-bd01-95b2a82e1907)
+![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/f985787a-28fc-49df-b721-013cea928c1c)
