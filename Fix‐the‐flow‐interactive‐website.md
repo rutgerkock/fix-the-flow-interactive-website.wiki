@@ -183,9 +183,10 @@ Nadat de gebruiker de tekstwolk heeft geopend stopt de button met het pulserende
 ![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/0a456f9f-1197-4fc8-9d00-b8c239178fda)
 
 ### Progressive Disclosure
-De gebruiker krijgt nadere uitleg pas nadat er een interactie heeft plaats gevonden.
+De gebruiker krijgt pas meer opties te zien nadat deze uitgeklapt worden.
 
-![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/f985787a-28fc-49df-b721-013cea928c1c)
+![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/09bf8985-169b-4751-8cb9-bf50c2b02094)
+![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/4f58da7f-8c13-4d85-a759-2f7615504088)
 
 
 ### Feedback
