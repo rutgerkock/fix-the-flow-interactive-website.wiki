@@ -186,3 +186,7 @@ Nadat de gebruiker de tekstwolk heeft geopend stopt de button met het pulserende
 De gebruiker krijgt nadere uitleg pas nadat er een interactie heeft plaats gevonden.
 
 ![image](https://github.com/rutgerkock/fix-the-flow-interactive-website/assets/114153177/f985787a-28fc-49df-b721-013cea928c1c)
+
+
+###Feedback
+Ziet er goed uit, zelfde als vorige feedback, maak het effect groter/uitgebreider/duidelijker zodat het beter zichtbaar is. En het duidelijker is dat er meer informatie achter de interactie zit.
