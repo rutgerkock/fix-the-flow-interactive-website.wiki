@@ -191,3 +191,15 @@ De gebruiker krijgt pas meer opties te zien nadat deze uitgeklapt worden.
 
 ### Feedback
 Ziet er goed uit, zelfde als vorige feedback, maak het effect groter/uitgebreider/duidelijker zodat het beter zichtbaar is. En het duidelijker is dat er meer informatie achter de interactie zit.
+
+
+### Zero State
+
+Wat is er?
+Er is een pagina met informatie over het besparen van regenwater. Je kan meer informatie vinden door middel van artikelen en er is een formulier die je kan invullen om meer informatie te krijgen over bRain.
+
+Waar ben je?
+Ik heb op de hoofdpagina van de website. Het is een onepage website.
+
+Waar kan je naartoe?
+Je kan naar de verschilende kopjes met informatie over bRain, je kan naar verschillende artikelen en je kan naar een formulier.
