@@ -193,7 +193,7 @@ De gebruiker krijgt pas meer opties te zien nadat deze uitgeklapt worden.
 Ziet er goed uit, zelfde als vorige feedback, maak het effect groter/uitgebreider/duidelijker zodat het beter zichtbaar is. En het duidelijker is dat er meer informatie achter de interactie zit.
 
 
-### Zero State
+## Zero State
 
 Wat is er?
 
